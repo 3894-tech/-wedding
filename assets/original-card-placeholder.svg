@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1060">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0c3f2f"/>
+      <stop offset="100%" stop-color="#06251c"/>
+    </linearGradient>
+    <linearGradient id="goldLine" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f0d99f"/>
+      <stop offset="50%" stop-color="#c49a47"/>
+      <stop offset="100%" stop-color="#e8cf8e"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="1060" fill="url(#bg)"/>
+  <rect x="34" y="34" width="732" height="992" rx="18" fill="none" stroke="url(#goldLine)" stroke-width="3"/>
+  <rect x="52" y="52" width="696" height="956" rx="12" fill="none" stroke="url(#goldLine)" stroke-width="1.2" stroke-dasharray="6 6"/>
+
+  <!-- Islamic Arch -->
+  <path d="M210 250 C210 155, 340 122, 400 88 C460 122, 590 155, 590 250" fill="none" stroke="url(#goldLine)" stroke-width="2.2"/>
+  <circle cx="400" cy="88" r="5.5" fill="#e8cf8e"/>
+
+  <text x="400" y="330" text-anchor="middle" font-family="Georgia, serif" font-size="38" fill="#f0d99f">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</text>
+  <line x1="240" y1="378" x2="560" y2="378" stroke="url(#goldLine)" stroke-width="1.2"/>
+
+  <text x="400" y="468" text-anchor="middle" font-family="Georgia, serif" font-size="22" letter-spacing="4" fill="#d9bc77">ROYAL WEDDING INVITATION</text>
+  <text x="400" y="548" text-anchor="middle" font-family="Georgia, serif" font-size="54" fill="#fcf9f2">Ayesha</text>
+  <text x="400" y="602" text-anchor="middle" font-family="Georgia, serif" font-size="30" fill="#d9bc77">&amp;</text>
+  <text x="400" y="668" text-anchor="middle" font-family="Georgia, serif" font-size="54" fill="#fcf9f2">Shakib</text>
+
+  <text x="400" y="758" text-anchor="middle" font-family="sans-serif" font-size="19" fill="#e8dcc2">Manjargaon, Badnapur, Jalna, Maharashtra</text>
+
+  <rect x="130" y="835" width="540" height="108" rx="12" fill="rgba(255,255,255,0.06)" stroke="#c49a47" stroke-width="1.4"/>
+  <text x="400" y="882" text-anchor="middle" font-family="sans-serif" font-size="17" font-weight="600" fill="#f0d99f">Drop your scanned card photo here:</text>
+  <text x="400" y="916" text-anchor="middle" font-family="monospace" font-size="16" fill="#fcf9f2">assets/original-card.jpg</text>
+</svg>

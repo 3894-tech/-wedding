@@ -1,0 +1,633 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Ayesha &amp; Shakib — Royal Islamic Wedding Invitation</title>
+  <meta
+    name="description"
+    content="With the blessings of Almighty Allah, you are cordially invited to the royal Nikah celebration of Ayesha &amp; Shakib in Manjargaon, Badnapur, Jalna, Maharashtra. Open the invitation for a special surprise."
+  />
+  <meta name="theme-color" content="#0b3d2e" />
+
+  <!-- Open Graph / WhatsApp Preview Metadata (STRICT: No date or time) -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Ayesha &amp; Shakib — Royal Islamic Wedding Invitation" />
+  <meta
+    property="og:description"
+    content="You're invited to the wedding celebration of Ayesha &amp; Shakib. Open this special invitation to reveal the wedding details."
+  />
+  <meta property="og:image" content="assets/original-card-placeholder.svg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Ayesha &amp; Shakib — Royal Islamic Wedding Invitation" />
+  <meta
+    name="twitter:description"
+    content="You're cordially invited to celebrate the union of Ayesha &amp; Shakib."
+  />
+
+  <!-- Custom Favicon -->
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+  <link rel="apple-touch-icon" href="assets/favicon.svg" />
+
+  <!-- Google Fonts (Arabic, Urdu, Devanagari, Display & Sans) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Great+Vibes&family=Montserrat:wght@300;400;500;600&family=Noto+Nastaliq+Urdu:wght@400;600&family=Noto+Sans+Devanagari:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="locked">
+  <!-- Subtle Gold Particles Canvas -->
+  <canvas id="ambientCanvas" aria-hidden="true"></canvas>
+
+  <!-- Celebration Sparkle Burst Canvas (fires when scratch card unlocks) -->
+  <canvas id="confettiCanvas" aria-hidden="true"></canvas>
+
+  <!-- =========================================================
+       1. FULL-SCREEN ROYAL ISLAMIC OPENING ENVELOPE
+       ========================================================= -->
+  <div id="envelopeOverlay" class="envelope-overlay" role="dialog" aria-modal="true" aria-label="Open wedding invitation">
+    <div class="envelope-pattern" aria-hidden="true"></div>
+    <div class="envelope-bg-glow" aria-hidden="true"></div>
+
+    <!-- Hanging Golden Lanterns on Gate -->
+    <div class="gate-lanterns" aria-hidden="true">
+      <div class="lantern lantern-sm lantern-left">
+        <div class="lantern-cord"></div>
+        <svg viewBox="0 0 60 110" class="lantern-svg">
+          <defs>
+            <radialGradient id="glowGate1" cx="50%" cy="55%" r="50%">
+              <stop offset="0%" stop-color="#fff4c4" stop-opacity="1" />
+              <stop offset="65%" stop-color="#e5b857" stop-opacity="0.45" />
+              <stop offset="100%" stop-color="#c49a47" stop-opacity="0" />
+            </radialGradient>
+          </defs>
+          <path d="M22 14 L38 14 L42 22 L18 22 Z" fill="#d4af5f" />
+          <path d="M18 22 C10 38, 10 62, 18 76 L42 76 C50 62, 50 38, 42 22 Z" fill="url(#glowGate1)" stroke="#e8cf8e" stroke-width="1.8" />
+          <path d="M30 22 L30 76 M22 24 C17 40, 17 60, 22 74 M38 24 C43 40, 43 60, 38 74" fill="none" stroke="#d4af5f" stroke-width="0.9" opacity="0.8" />
+          <path d="M20 76 L40 76 L36 86 L24 86 Z" fill="#d4af5f" />
+          <circle cx="30" cy="92" r="3" fill="#f0d99f" />
+          <path d="M30 95 L30 105" stroke="#d4af5f" stroke-width="1.2" />
+        </svg>
+      </div>
+      <div class="lantern lantern-sm lantern-right">
+        <div class="lantern-cord"></div>
+        <svg viewBox="0 0 60 110" class="lantern-svg">
+          <defs>
+            <radialGradient id="glowGate2" cx="50%" cy="55%" r="50%">
+              <stop offset="0%" stop-color="#fff4c4" stop-opacity="1" />
+              <stop offset="65%" stop-color="#e5b857" stop-opacity="0.45" />
+              <stop offset="100%" stop-color="#c49a47" stop-opacity="0" />
+            </radialGradient>
+          </defs>
+          <path d="M22 14 L38 14 L42 22 L18 22 Z" fill="#d4af5f" />
+          <path d="M18 22 C10 38, 10 62, 18 76 L42 76 C50 62, 50 38, 42 22 Z" fill="url(#glowGate2)" stroke="#e8cf8e" stroke-width="1.8" />
+          <path d="M30 22 L30 76 M22 24 C17 40, 17 60, 22 74 M38 24 C43 40, 43 60, 38 74" fill="none" stroke="#d4af5f" stroke-width="0.9" opacity="0.8" />
+          <path d="M20 76 L40 76 L36 86 L24 86 Z" fill="#d4af5f" />
+          <circle cx="30" cy="92" r="3" fill="#f0d99f" />
+          <path d="M30 95 L30 105" stroke="#d4af5f" stroke-width="1.2" />
+        </svg>
+      </div>
+    </div>
+
+    <div class="envelope-stage">
+      <p class="envelope-bismillah" lang="ar" dir="rtl" id="gateBismillah">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</p>
+      <p class="envelope-names-top">AYESHA &amp; SHAKIB</p>
+      <p class="envelope-tagline" id="gateTagline">You're Cordially Invited</p>
+
+      <div class="envelope-card" id="envelopeCard">
+        <div class="envelope-back"></div>
+        <div class="envelope-letter">
+          <span class="letter-eyebrow">Royal Islamic Invitation</span>
+          <span class="letter-names">Ayesha &amp; Shakib</span>
+          <span class="letter-sub">A Special Surprise Awaits</span>
+        </div>
+        <div class="envelope-pocket"></div>
+        <div class="envelope-flap"></div>
+
+        <button id="sealBtn" class="wax-seal-btn" type="button" aria-label="Tap golden seal to open invitation">
+          <span class="wax-seal-ring"></span>
+          <span class="wax-seal-monogram">A &amp; S</span>
+        </button>
+      </div>
+
+      <button id="openInvitationBtn" class="btn btn-gold open-cta-btn" type="button">
+        Open Invitation
+      </button>
+    </div>
+  </div>
+
+  <!-- Floating Music Control (STRICT: Manual Play/Pause Only — No Autoplay) -->
+  <button
+    id="musicToggleBtn"
+    class="music-fab"
+    type="button"
+    aria-label="Play background music"
+    aria-pressed="false"
+    title="Play / Pause Music"
+  >
+    <svg class="music-icon-play" viewBox="0 0 24 24" aria-hidden="true">
+      <path d="M8 5v14l11-7z" fill="currentColor" />
+    </svg>
+    <svg class="music-icon-pause" viewBox="0 0 24 24" aria-hidden="true">
+      <path d="M6 5h4v14H6zm8 0h4v14h-4z" fill="currentColor" />
+    </svg>
+  </button>
+  <audio id="bgAudio" loop preload="none"></audio>
+
+  <!-- =========================================================
+       MAIN ROYAL INVITATION PAGE
+       ========================================================= -->
+  <main id="invitationMain" class="invitation-main">
+    <!-- Decorative Hanging Golden Lanterns -->
+    <div class="hero-lanterns" aria-hidden="true">
+      <div class="lantern l-1">
+        <div class="lantern-cord" style="height: 50px"></div>
+        <svg viewBox="0 0 60 110" class="lantern-svg">
+          <defs>
+            <radialGradient id="glowHero1" cx="50%" cy="55%" r="50%">
+              <stop offset="0%" stop-color="#fff8d6" stop-opacity="1" />
+              <stop offset="60%" stop-color="#e5b857" stop-opacity="0.45" />
+              <stop offset="100%" stop-color="#c49a47" stop-opacity="0" />
+            </radialGradient>
+          </defs>
+          <path d="M22 14 L38 14 L42 22 L18 22 Z" fill="#c49a47" />
+          <path d="M18 22 C9 38, 9 62, 18 76 L42 76 C51 62, 51 38, 42 22 Z" fill="url(#glowHero1)" stroke="#e8cf8e" stroke-width="1.8" />
+          <path d="M30 22 L30 76 M22 24 C17 40, 17 60, 22 74 M38 24 C43 40, 43 60, 38 74" fill="none" stroke="#c49a47" stroke-width="0.9" opacity="0.8" />
+          <path d="M20 76 L40 76 L36 86 L24 86 Z" fill="#c49a47" />
+          <circle cx="30" cy="92" r="3" fill="#f0d99f" />
+        </svg>
+      </div>
+      <div class="lantern l-2">
+        <div class="lantern-cord" style="height: 92px"></div>
+        <svg viewBox="0 0 60 110" class="lantern-svg">
+          <defs>
+            <radialGradient id="glowHero2" cx="50%" cy="55%" r="50%">
+              <stop offset="0%" stop-color="#fff8d6" stop-opacity="1" />
+              <stop offset="60%" stop-color="#e5b857" stop-opacity="0.42" />
+              <stop offset="100%" stop-color="#c49a47" stop-opacity="0" />
+            </radialGradient>
+          </defs>
+          <path d="M24 12 L36 12 L40 20 L20 20 Z" fill="#c49a47" />
+          <path d="M20 20 C12 36, 12 60, 20 74 L40 74 C48 60, 48 36, 40 20 Z" fill="url(#glowHero2)" stroke="#e8cf8e" stroke-width="1.8" />
+          <path d="M30 20 L30 74 M23 22 C18 38, 18 58, 23 72 M37 22 C42 38, 42 58, 37 72" fill="none" stroke="#c49a47" stroke-width="0.9" opacity="0.8" />
+          <path d="M22 74 L38 74 L34 83 L26 83 Z" fill="#c49a47" />
+          <circle cx="30" cy="88" r="2.6" fill="#f0d99f" />
+        </svg>
+      </div>
+      <div class="lantern l-3">
+        <div class="lantern-cord" style="height: 82px"></div>
+        <svg viewBox="0 0 60 110" class="lantern-svg">
+          <defs>
+            <radialGradient id="glowHero3" cx="50%" cy="55%" r="50%">
+              <stop offset="0%" stop-color="#fff8d6" stop-opacity="1" />
+              <stop offset="60%" stop-color="#e5b857" stop-opacity="0.42" />
+              <stop offset="100%" stop-color="#c49a47" stop-opacity="0" />
+            </radialGradient>
+          </defs>
+          <path d="M24 12 L36 12 L40 20 L20 20 Z" fill="#c49a47" />
+          <path d="M20 20 C12 36, 12 60, 20 74 L40 74 C48 60, 48 36, 40 20 Z" fill="url(#glowHero3)" stroke="#e8cf8e" stroke-width="1.8" />
+          <path d="M30 20 L30 74 M23 22 C18 38, 18 58, 23 72 M37 22 C42 38, 42 58, 37 72" fill="none" stroke="#c49a47" stroke-width="0.9" opacity="0.8" />
+          <path d="M22 74 L38 74 L34 83 L26 83 Z" fill="#c49a47" />
+          <circle cx="30" cy="88" r="2.6" fill="#f0d99f" />
+        </svg>
+      </div>
+      <div class="lantern l-4">
+        <div class="lantern-cord" style="height: 46px"></div>
+        <svg viewBox="0 0 60 110" class="lantern-svg">
+          <defs>
+            <radialGradient id="glowHero4" cx="50%" cy="55%" r="50%">
+              <stop offset="0%" stop-color="#fff8d6" stop-opacity="1" />
+              <stop offset="60%" stop-color="#e5b857" stop-opacity="0.45" />
+              <stop offset="100%" stop-color="#c49a47" stop-opacity="0" />
+            </radialGradient>
+          </defs>
+          <path d="M22 14 L38 14 L42 22 L18 22 Z" fill="#c49a47" />
+          <path d="M18 22 C9 38, 9 62, 18 76 L42 76 C51 62, 51 38, 42 22 Z" fill="url(#glowHero4)" stroke="#e8cf8e" stroke-width="1.8" />
+          <path d="M30 22 L30 76 M22 24 C17 40, 17 60, 22 74 M38 24 C43 40, 43 60, 38 74" fill="none" stroke="#c49a47" stroke-width="0.9" opacity="0.8" />
+          <path d="M20 76 L40 76 L36 86 L24 86 Z" fill="#c49a47" />
+          <circle cx="30" cy="92" r="3" fill="#f0d99f" />
+        </svg>
+      </div>
+    </div>
+
+    <!-- =========================================================
+         2. ROYAL EMERALD & IVORY HERO (STRICT: NO DATE/TIME)
+         ========================================================= -->
+    <section class="hero-section" id="hero">
+      <div class="hero-arch-frame">
+        <!-- Corner White Rose & Botanical SVG Flourishes -->
+        <svg class="floral-corner floral-tl" viewBox="0 0 180 180" aria-hidden="true">
+          <path d="M14 14 Q64 20 96 64 Q120 98 164 114" fill="none" stroke="#d4af5f" stroke-width="1.3" opacity="0.7" />
+          <path d="M14 14 Q28 68 68 102 Q98 128 118 166" fill="none" stroke="#d4af5f" stroke-width="1" opacity="0.5" />
+          <g transform="translate(38,38)">
+            <circle r="22" fill="#fffdf8" stroke="#e4d6b5" stroke-width="1.1" />
+            <path d="M-12,-4 C-6,-18 12,-14 10,-2 C18,6 6,18 -4,12 C-16,16 -20,2 -12,-4Z" fill="#faf4e6" stroke="#d9c390" stroke-width="0.9" />
+            <path d="M-6,-2 C-3,-10 7,-7 5,0 C9,5 2,10 -3,7 C-9,8 -10,1 -6,-2Z" fill="#f3e6c7" />
+            <circle r="3" fill="#d4af5f" opacity="0.8" />
+          </g>
+          <g transform="translate(80,26) scale(0.62)">
+            <circle r="20" fill="#fffdf8" stroke="#e4d6b5" stroke-width="1.2" />
+            <path d="M-11,-3 C-5,-15 11,-12 9,-1 C15,6 5,15 -4,10 C-14,13 -17,1 -11,-3Z" fill="#f8f0dd" stroke="#d4b878" stroke-width="0.9" />
+            <circle r="3.2" fill="#c9a14a" opacity="0.8" />
+          </g>
+          <g transform="translate(26,82) scale(0.58)">
+            <circle r="20" fill="#fffdf8" stroke="#e4d6b5" stroke-width="1.2" />
+            <path d="M-11,-3 C-5,-15 11,-12 9,-1 C15,6 5,15 -4,10 C-14,13 -17,1 -11,-3Z" fill="#f8f0dd" stroke="#d4b878" stroke-width="0.9" />
+            <circle r="3.2" fill="#c9a14a" opacity="0.8" />
+          </g>
+          <path d="M58 58 Q88 52 104 38 Q84 68 58 58Z" fill="#2c6f55" opacity="0.72" />
+          <path d="M54 64 Q48 92 34 110 Q66 90 54 64Z" fill="#1e5742" opacity="0.68" />
+        </svg>
+
+        <svg class="floral-corner floral-tr" viewBox="0 0 180 180" aria-hidden="true">
+          <path d="M14 14 Q64 20 96 64 Q120 98 164 114" fill="none" stroke="#d4af5f" stroke-width="1.3" opacity="0.7" />
+          <path d="M14 14 Q28 68 68 102 Q98 128 118 166" fill="none" stroke="#d4af5f" stroke-width="1" opacity="0.5" />
+          <g transform="translate(38,38)">
+            <circle r="22" fill="#fffdf8" stroke="#e4d6b5" stroke-width="1.1" />
+            <path d="M-12,-4 C-6,-18 12,-14 10,-2 C18,6 6,18 -4,12 C-16,16 -20,2 -12,-4Z" fill="#faf4e6" stroke="#d9c390" stroke-width="0.9" />
+            <path d="M-6,-2 C-3,-10 7,-7 5,0 C9,5 2,10 -3,7 C-9,8 -10,1 -6,-2Z" fill="#f3e6c7" />
+            <circle r="3" fill="#d4af5f" opacity="0.8" />
+          </g>
+          <g transform="translate(80,26) scale(0.62)">
+            <circle r="20" fill="#fffdf8" stroke="#e4d6b5" stroke-width="1.2" />
+            <path d="M-11,-3 C-5,-15 11,-12 9,-1 C15,6 5,15 -4,10 C-14,13 -17,1 -11,-3Z" fill="#f8f0dd" stroke="#d4b878" stroke-width="0.9" />
+            <circle r="3.2" fill="#c9a14a" opacity="0.8" />
+          </g>
+          <g transform="translate(26,82) scale(0.58)">
+            <circle r="20" fill="#fffdf8" stroke="#e4d6b5" stroke-width="1.2" />
+            <path d="M-11,-3 C-5,-15 11,-12 9,-1 C15,6 5,15 -4,10 C-14,13 -17,1 -11,-3Z" fill="#f8f0dd" stroke="#d4b878" stroke-width="0.9" />
+            <circle r="3.2" fill="#c9a14a" opacity="0.8" />
+          </g>
+          <path d="M58 58 Q88 52 104 38 Q84 68 58 58Z" fill="#2c6f55" opacity="0.72" />
+          <path d="M54 64 Q48 92 34 110 Q66 90 54 64Z" fill="#1e5742" opacity="0.68" />
+        </svg>
+
+        <div class="hero-content reveal">
+          <p class="bismillah-arabic" lang="ar" dir="rtl" id="bismillahText">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</p>
+          <p class="bismillah-translation">In the name of Allah, the Most Gracious, the Most Merciful</p>
+
+          <div class="ornament-divider" aria-hidden="true">
+            <span></span><i>✦</i><span></span>
+          </div>
+
+          <p class="hero-eyebrow">Royal Islamic Wedding Invitation</p>
+
+          <h1 class="couple-title">
+            <span class="name-script" id="heroBrideName">Ayesha</span>
+            <span class="name-amp">&amp;</span>
+            <span class="name-script" id="heroGroomName">Shakib</span>
+          </h1>
+
+          <p class="couple-hindi">
+            <span id="heroBrideHindi">आयशा</span>
+            <span class="hindi-dot">•</span>
+            <span id="heroGroomHindi">शाकिब</span>
+          </p>
+
+          <div class="hero-mystery-pill">
+            <span>A Special Surprise Awaits Below</span>
+          </div>
+
+          <p class="hero-venue-line">
+            <span id="heroVenueShort">Manjargaon, Badnapur, Jalna, Maharashtra</span>
+          </p>
+
+          <div class="hero-actions">
+            <a href="#scratch-section" class="btn btn-gold">Reveal Wedding Date</a>
+            <a href="#couple-section" class="scroll-cue" aria-label="Scroll to bride and groom details">
+              <span>Explore Invitation</span>
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         3. BRIDE & GROOM INTRODUCTION (STRICT: NO DATE/TIME)
+         ========================================================= -->
+    <section class="section ivory-band" id="couple-section">
+      <div class="container">
+        <div class="section-heading reveal">
+          <span class="section-kicker">Together With Their Families</span>
+          <h2>Bride &amp; Groom</h2>
+          <div class="ornament-divider" aria-hidden="true">
+            <span></span><i>❖</i><span></span>
+          </div>
+        </div>
+
+        <div class="couple-grid">
+          <article class="person-card reveal">
+            <div class="person-arch-border" aria-hidden="true"></div>
+            <span class="person-role">The Bride • दुल्हन</span>
+            <h3 class="person-name" id="brideFullName">AYESHA</h3>
+            <p class="person-hindi" id="brideHindiName">आयशा</p>
+
+            <div class="person-divider" aria-hidden="true"></div>
+
+            <p class="person-meta-label">Daughter of</p>
+            <p class="person-parent" id="brideFather">Afsar Noor Sheikh</p>
+            <p class="person-parent-hindi" id="brideFatherHindi">अफसर नूर शेख</p>
+
+            <p class="person-meta-label">Residence</p>
+            <p class="person-address" id="brideResidence">
+              Manjargaon, Taluka Badnapur, District Jalna, Maharashtra.
+            </p>
+          </article>
+
+          <div class="couple-connector reveal" aria-hidden="true">
+            <div class="connector-ring"><span>&amp;</span></div>
+          </div>
+
+          <article class="person-card reveal">
+            <div class="person-arch-border" aria-hidden="true"></div>
+            <span class="person-role">The Groom • दूल्हा</span>
+            <h3 class="person-name" id="groomFullName">SHAKIB</h3>
+            <p class="person-hindi" id="groomHindiName">शाकिब</p>
+
+            <div class="person-divider" aria-hidden="true"></div>
+
+            <p class="person-meta-label">Son of</p>
+            <p class="person-parent" id="groomFather">Afsar Razzaq Beg</p>
+            <p class="person-parent-hindi" id="groomFatherHindi">अफसर रज्जाक बेग</p>
+
+            <p class="person-meta-label">Residence</p>
+            <p class="person-address" id="groomResidence">
+              [Please add exact groom residence from original invitation card]
+            </p>
+            <span class="pending-badge" id="groomResidencePendingBadge" hidden>
+              Pending verification from original card
+            </span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         4. INTERACTIVE SCRATCH CARD (STRICT DATE PRIVACY GATE)
+            Wedding date, time, Islamic date & countdown are injected
+            ONLY after visitor scratches >= 65% of the card.
+         ========================================================= -->
+    <section class="section emerald-band" id="scratch-section">
+      <div class="container">
+        <div class="section-heading light-heading reveal">
+          <span class="section-kicker">Royal Reveal</span>
+          <p class="scratch-urdu-heading" lang="ur" dir="rtl" id="scratchPreUrdu">ایک خاص پیغام آپ کے انتظار میں ہے</p>
+          <h2 id="scratchPreTitle">A Special Surprise Awaits You</h2>
+          <p class="section-subtext" id="scratchPreSubtitle">Scratch Here to Reveal the Wedding Details</p>
+        </div>
+
+        <div class="scratch-card-wrapper reveal">
+          <div class="scratch-card-inner" id="scratchCardInner">
+            <!-- Empty before scratching: content injected dynamically after >= 65% -->
+            <div class="scratch-revealed-content" id="scratchRevealedContent" aria-live="polite"></div>
+            <canvas id="scratchCanvas" aria-label="Scratch at least 65 percent to reveal the wedding details"></canvas>
+          </div>
+
+          <div class="scratch-progress-row">
+            <div class="scratch-progress-track" aria-hidden="true">
+              <div class="scratch-progress-fill" id="scratchProgressFill"></div>
+            </div>
+            <span class="scratch-progress-text" id="scratchProgressText">0% revealed</span>
+          </div>
+
+          <p class="scratch-hint-note" id="scratchHintNote">
+            Keep scratching gently with your finger or mouse to unlock the wedding date &amp; countdown.
+          </p>
+          <button id="resetScratchBtn" class="text-btn light-text-btn" type="button" hidden>
+            Hide &amp; Scratch Again
+          </button>
+        </div>
+
+        <!-- Gated Countdown Container — Completely hidden & empty until scratch >= 65% -->
+        <div id="revealedEventPanel" class="revealed-event-panel" hidden></div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         5. ORIGINAL INVITATION CARD
+         ========================================================= -->
+    <section class="section ivory-band" id="original-card-section">
+      <div class="container">
+        <div class="section-heading reveal">
+          <span class="section-kicker">Keepsake Edition</span>
+          <h2>Original Invitation Card</h2>
+          <div class="ornament-divider" aria-hidden="true">
+            <span></span><i>❖</i><span></span>
+          </div>
+        </div>
+
+        <div class="card-showcase reveal">
+          <button type="button" class="card-preview-btn" id="openCardModalBtn" aria-label="Enlarge original wedding invitation card">
+            <img
+              id="originalCardImg"
+              src="assets/original-card.jpg"
+              alt="Original Wedding Invitation Card — Ayesha &amp; Shakib"
+              loading="lazy"
+            />
+            <span class="zoom-hint">Tap to view full card</span>
+          </button>
+          <p class="card-caption" id="originalCardCaption">Original Printed Invitation Card (मूल निमंत्रण पत्र)</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         6. FAMILY INVITATION, TANAAWUL-E-TA'AM & AL-MUNTAZIREEN
+         ========================================================= -->
+    <section class="section cream-band" id="family-section">
+      <div class="container">
+        <div class="luxury-panel reveal">
+          <span class="section-kicker">With Warmest Regards</span>
+          <h2>Family Invitation</h2>
+          <div class="ornament-divider" aria-hidden="true">
+            <span></span><i>✦</i><span></span>
+          </div>
+
+          <p class="family-text-hindi" id="familyIntroHindi"></p>
+          <p class="family-text-en" id="familyIntroEnglish"></p>
+
+          <div class="family-subgrid">
+            <div class="family-subcard">
+              <span class="subcard-tag" id="tanaawulTitleEnglish">Tanaawul-e-Ta'am</span>
+              <h3 class="subcard-heading urdu-text" lang="ur" dir="rtl" id="tanaawulTitleUrdu">تناولِ طعام</h3>
+              <p class="subcard-body" id="tanaawulDetails"></p>
+              <p class="subcard-note" id="tanaawulNote"></p>
+              <span class="pending-badge" id="tanaawulPendingBadge" hidden>
+                Pending confirmation from original card
+              </span>
+            </div>
+
+            <div class="family-subcard">
+              <span class="subcard-tag" id="alMuntazireenTitleEnglish">Al-Muntazireen</span>
+              <h3 class="subcard-heading" id="alMuntazireenTitleHindi">अल-मुन्तज़िरीन</h3>
+              <ul class="muntazireen-list" id="muntazireenList"></ul>
+              <p class="subcard-note" id="muntazireenNote"></p>
+              <span class="pending-badge" id="muntazireenPendingBadge" hidden>
+                Add exact names from original card in config.js
+              </span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         7. INTERACTIVE PHOTO GALLERY
+         ========================================================= -->
+    <section class="section ivory-band" id="gallery-section">
+      <div class="container">
+        <div class="section-heading reveal">
+          <span class="section-kicker">Cherished Moments</span>
+          <h2>Wedding Gallery</h2>
+          <div class="ornament-divider" aria-hidden="true">
+            <span></span><i>❖</i><span></span>
+          </div>
+        </div>
+        <div class="gallery-grid reveal" id="galleryGrid"></div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         8. WEDDING LOCATION & GOOGLE MAPS (NO DATE/TIME)
+         ========================================================= -->
+    <section class="section emerald-band" id="venue-section">
+      <div class="container">
+        <div class="emerald-panel reveal">
+          <span class="section-kicker">Wedding Venue</span>
+          <h2>Location &amp; Directions</h2>
+          <div class="ornament-divider" aria-hidden="true">
+            <span></span><i>✦</i><span></span>
+          </div>
+
+          <div class="venue-details">
+            <div class="venue-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24">
+                <path
+                  d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"
+                  fill="currentColor"
+                />
+              </svg>
+            </div>
+            <h3 class="venue-name" id="venueName">Manjargaon</h3>
+            <p class="venue-address" id="venueFullAddress">
+              Manjargaon, Taluka Badnapur, District Jalna, Maharashtra.
+            </p>
+            <p class="venue-pluscode">
+              Plus Code: <strong id="venuePlusCode">QPXX+H8G Manjargaon, Maharashtra.</strong>
+            </p>
+          </div>
+
+          <div class="map-frame-wrap">
+            <iframe
+              title="Wedding venue map — Manjargaon, Badnapur, Jalna, Maharashtra"
+              src="https://maps.google.com/maps?q=QPXX%2BH8G%20Manjargaon%2C%20Maharashtra&t=&z=14&ie=UTF8&iwloc=&output=embed"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+            ></iframe>
+          </div>
+
+          <div class="venue-actions">
+            <a
+              id="getDirectionsBtn"
+              class="btn btn-gold"
+              href="https://www.google.com/maps/search/?api=1&query=QPXX%2BH8G%20Manjargaon%2C%20Maharashtra"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M21.71 11.29l-9-9a1 1 0 0 0-1.42 0l-9 9a1 1 0 0 0 0 1.42l9 9a1 1 0 0 0 1.42 0l9-9a1 1 0 0 0 0-1.42zM14 14.5V12h-4v3H8v-4a1 1 0 0 1 1-1h5V7.5l3.5 3.5L14 14.5z" fill="currentColor" />
+              </svg>
+              GET DIRECTIONS
+            </a>
+            <button id="copyAddressBtn" class="btn btn-outline-light" type="button">
+              Copy Address
+            </button>
+          </div>
+          <p class="copy-feedback" id="copyFeedback" role="status" aria-live="polite"></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         9. CONTACTS & WHATSAPP SHARING (NO DATE/TIME)
+         ========================================================= -->
+    <section class="section ivory-band" id="contact-section">
+      <div class="container">
+        <div class="luxury-panel reveal">
+          <span class="section-kicker">Reach Out &amp; Share</span>
+          <h2>Contacts &amp; WhatsApp Sharing</h2>
+          <div class="ornament-divider" aria-hidden="true">
+            <span></span><i>✦</i><span></span>
+          </div>
+
+          <div class="contact-grid" id="contactGrid"></div>
+
+          <div class="share-cta">
+            <p class="share-prompt">Share this royal invitation with family &amp; friends</p>
+            <a
+              id="whatsappShareBtn"
+              class="btn btn-whatsapp"
+              href="https://wa.me/"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path
+                  d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.85 9.85 0 0 0 12.04 2zm5.79 14.12c-.24.68-1.42 1.3-1.96 1.38-.5.07-1.13.1-1.82-.12-.42-.13-.96-.31-1.65-.61-2.91-1.26-4.81-4.18-4.96-4.38-.14-.19-1.18-1.57-1.18-3 0-1.43.75-2.13 1.02-2.42.26-.29.58-.36.77-.36h.55c.18 0 .42-.07.65.5.24.58.82 2 .89 2.14.07.14.12.31.02.5-.1.19-.14.31-.29.48-.14.17-.3.38-.43.5-.14.14-.29.3-.13.58.17.29.75 1.24 1.61 2 1.11.99 2.04 1.3 2.33 1.44.29.14.46.12.63-.07.17-.19.72-.84.91-1.13.19-.29.39-.24.65-.14.26.1 1.69.8 1.98.94.29.14.48.21.55.33.07.12.07.7-.17 1.38z"
+                  fill="currentColor"
+                />
+              </svg>
+              Share Invitation on WhatsApp
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         10. FINAL THANK-YOU SCREEN (STRICT: NO DATE/TIME)
+         ========================================================= -->
+    <footer class="closing-section" id="closing">
+      <div class="container reveal">
+        <p class="closing-arabic" lang="ar" dir="rtl" id="closingArabic">جَزَاكُمُ اللّٰهُ خَيْرًا</p>
+        <h2 class="closing-title" id="closingTitle">Thank You &amp; See You Soon</h2>
+        <p class="closing-message" id="closingMessage">
+          Your presence and prayers mean the world to our families. May Almighty Allah bless Ayesha &amp; Shakib with love, harmony, and barakah.
+        </p>
+
+        <div class="ornament-divider" aria-hidden="true">
+          <span></span><i>✦</i><span></span>
+        </div>
+
+        <p class="closing-couple">Ayesha &amp; Shakib</p>
+        <p class="closing-place">Manjargaon, Badnapur, Jalna, Maharashtra</p>
+
+        <a
+          class="brand-link"
+          href="https://luminosoft.in"
+          target="_blank"
+          rel="noopener noreferrer"
+        >luminosoft.in</a>
+      </div>
+    </footer>
+  </main>
+
+  <!-- Image Lightbox Modal (Original Card & Gallery) -->
+  <div id="lightboxModal" class="card-modal" role="dialog" aria-modal="true" aria-label="Enlarged image preview" hidden>
+    <button type="button" id="closeLightboxBtn" class="modal-close-btn" aria-label="Close preview">&times;</button>
+    <img id="lightboxImg" src="" alt="" />
+    <p id="lightboxCaption" class="modal-caption"></p>
+  </div>
+
+  <!-- Central Editable Config -->
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
